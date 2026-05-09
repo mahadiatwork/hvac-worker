@@ -1,0 +1,25 @@
+{
+  "name": "hvac-report-worker",
+  "version": "1.0.0",
+  "description": "Background worker that renders HVAC PDF/DOCX reports and uploads them to Supabase Storage",
+  "private": true,
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc --project tsconfig.json",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@react-pdf/renderer": "^4.3.2",
+    "@supabase/supabase-js": "^2.96.0",
+    "docx": "^9.6.1",
+    "react": "19.2.4",
+    "sharp": "^0.34.2"
+  },
+  "devDependencies": {
+    "@types/node": "20.11.5",
+    "@types/react": "19.2.14",
+    "tsx": "^4.19.4",
+    "typescript": "^6.0.3"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "lib": ["ES2022"],
+    "outDir": "dist",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "jsx": "react",
+    "paths": {
+      "@/app/api/reports/_document": ["../app/api/reports/_document"],
+      "@/app/api/reports/_docx": ["../app/api/reports/_docx"]
+    }
+  },
+  "include": ["src/**/*", "../app/api/reports/_document.tsx", "../app/api/reports/_docx.ts", "../lib/reports/render.ts"],
+  "exclude": ["node_modules", "dist"]
+}
